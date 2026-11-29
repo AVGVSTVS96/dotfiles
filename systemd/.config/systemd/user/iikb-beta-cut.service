@@ -1,0 +1,9 @@
+[Unit]
+Description=iikb: cuts a TestFlight beta from main, with its testers' note, when beta has sat 24 hours behind it (scripts/beta-cut)
+ConditionHost=server
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Developer/iikb
+Environment=PATH=%h/.local/bin:%h/.bun/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/.local/bin/enclave run GH_TOKEN=hex-env/GITHUB_TOKEN %h/Developer/iikb/scripts/beta-cut
