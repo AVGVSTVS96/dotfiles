@@ -1,6 +1,6 @@
 ---
 name: workflow-dashboard-template
-description: Live HTML dashboard for a Claude Code dynamic workflow (the Workflow tool). Use when asked to create a visualization, dashboard, tracker or "mission control" for a workflow that is running or just ran.
+description: "A live HTML dashboard for a Claude Code workflow run by the Workflow tool. Use when asked for a dashboard, tracker or \"mission control\" for a running or finished workflow."
 ---
 
 # Workflow dashboard

@@ -1,6 +1,6 @@
 ---
 name: download-web-video
-description: Resolve, download, resume, and verify video exposed by a web page. Use when Codex needs to save an authorized web video from a page URL, direct media URL, browser-loaded media element, HLS/DASH manifest, or short-lived signed media request.
+description: "Save a video a web page plays, from a page URL, a direct or signed media URL, or an HLS/DASH manifest, resumed and verified. Use when asked to download a web video."
 ---
 
 # Download Web Video

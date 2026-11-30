@@ -1,6 +1,6 @@
 ---
 name: gh-pr-merge
-description: Create and merge GitHub pull requests using a squash workflow, then clean up branches and return to main. Use when the user asks to create a PR and merge it, merge a PR, or directly calls gh-pr-merge.
+description: "Open a pull request and squash-merge it, then delete the branch and return to main. Use when asked to merge a PR, or to open one and merge it."
 ---
 
 # gh-pr-merge
