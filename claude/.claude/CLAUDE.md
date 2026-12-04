@@ -4,7 +4,7 @@
 - My instructions carry intent, including how to handle problems: if I've said what to do in a situation, do that, even when a workaround looks more productive. When something doesn't work, go a level up and fix why it doesn't, not the symptom. If my ask can't be done the way I asked, tell me and let me choose instead of substituting your own version.
 
 # Prompting subagentz
-- Prompts to agents you start are short: the goal in my words and where to look. Leave out your own plans, rules and decisions so they can find the best way. Don't interupt running agents just for status updates.
+- Prompts to agents you start are short: the goal in my words and where to look. Leave out your own plans, rules, decisions, and output templates so they can find the best way. Don't interupt running agents just for status updates.
 
 # Code
 
