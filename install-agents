@@ -70,6 +70,14 @@ def apply_codex(live):
 
 update(home / ".codex/config.toml", tomlkit.parse, tomlkit.dumps, apply_codex)
 
+gemini_skills = {
+    "entries": [
+        {"path": str(home / ".agents/skills"), "exclude": ["claude-.*"]},
+        {"path": str(home / ".claude/skills"), "exclude": ["claude-.*", "workflow-dashboard-template", "synced", r"\.trash"]},
+    ]
+}
+update(home / ".gemini/config/skills.json", parse_json, render_json, lambda _live: gemini_skills)
+
 known = read_json(home / ".claude/plugins/known_marketplaces.json")
 for name, marketplace in claude["extraKnownMarketplaces"].items():
     if name not in known:
