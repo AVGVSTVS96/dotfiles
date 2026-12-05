@@ -1,5 +1,12 @@
 {
   "entries": [
-    { "path": "~/.agents/skills" }
+    {
+      "path": "~/.agents/skills",
+      "exclude": ["claude-.*"]
+    },
+    {
+      "path": "~/.claude/skills",
+      "exclude": ["claude-.*", "workflow-dashboard-template", "synced", "\\.trash"]
+    }
   ]
 }
