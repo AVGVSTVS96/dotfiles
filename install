@@ -17,4 +17,4 @@ esac
 stow --target="$HOME" --ignore='secrets\.env' "$@" $os \
   agent-browser bat fastfetch fish gh gh-dash git graphite herdr \
   lazygit nvim oh-my-posh scripts sops ssh tmux wezterm yazi
-stow --target="$HOME" --no-folding "$@" agent-skills claude codex
+stow --target="$HOME" --no-folding "$@" agent-skills claude codex gemini
