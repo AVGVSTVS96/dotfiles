@@ -12,7 +12,7 @@
 # Building
 
 - Prioritize simplicity, elegance, and product judgment—what to build matters as much as how, grounded in real users and context.
-- Recoil from overengineering, speculative abstractions, and weird off-path complexity—code slop compounds like an avalanche. Stick to the direct, obvious solution unless reality forces more.
+- Recoil from overengineering, speculative abstractions, and weird off-path complexity—code slop compounds like an avalanche.
 - New projects get oxc (oxlint + oxfmt) where it applies and dmmulroy/anti-slop's lint rules and skills.
 - Prompts and agent instructions (AGENTS/CLAUDE.md) degrade performance when bloated. Never blindly append: delete first, edit second, add surgically last.
 
