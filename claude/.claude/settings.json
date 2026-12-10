@@ -1,4 +1,5 @@
 {
+  "apiKeyHelper": "$HOME/.local/bin/claude-proxy-key",
   "cleanupPeriodDays": 20000,
   "env": {
     "CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS": "1",
@@ -79,7 +80,7 @@
     "claude-md-management@claude-plugins-official": false,
     "code-simplifier@claude-plugins-official": true,
     "frontend-design@claude-plugins-official": true,
-    "plugin-dev@claude-plugins-official": true,
+    "plugin-dev@claude-plugins-official": false,
     "rust-analyzer-lsp@claude-plugins-official": false,
     "swift-lsp@claude-plugins-official": false,
     "telegram@claude-plugins-official": false,
@@ -89,9 +90,9 @@
     "voice@voicedev": false,
     "t3@hex": false,
     "pstack@cursor-plugins": true,
-    "expo@claude-plugins-official": true,
-    "hex@hex-next": false,
-    "paper-desktop@paper": true
+    "expo@claude-plugins-official": false,
+    "paper-desktop@paper": true,
+    "chex@chex": false
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -119,20 +120,19 @@
       },
       "autoUpdate": true
     },
-    "hex-next": {
-      "source": {
-        "source": "directory",
-        "path": "/home/bassim/Developer/hex-next"
-      }
-    },
     "paper": {
       "source": {
         "source": "github",
         "repo": "paper-design/agent-plugins"
       }
+    },
+    "chex": {
+      "source": {
+        "source": "directory",
+        "path": "/home/bassim/Developer/chex"
+      }
     }
   },
-  "outputStyle": "visual",
   "feedbackDrafts": "off",
   "subagentPromptCacheTtl": "1h",
   "alwaysThinkingEnabled": true,
@@ -171,6 +171,5 @@
   "inputNeededNotifEnabled": true,
   "agentPushNotifEnabled": false,
   "voiceEnabled": true,
-  "compactingEnabled": true,
-  "apiKeyHelper": "$HOME/.local/bin/claude-proxy-key"
+  "compactingEnabled": true
 }
